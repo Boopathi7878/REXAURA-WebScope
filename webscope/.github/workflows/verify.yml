@@ -1,0 +1,26 @@
+name: Verify
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TEST_MONGO: mongodb://127.0.0.1:27019/webscope_test?replicaSet=rs0
+      TEST_REDIS: redis://127.0.0.1:6389
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: docker compose -f compose.test.yaml up --wait --detach
+      - run: npm run integration
+      - run: PROFILE=mixed CYCLES=3 npm run bench
+      - if: always()
+        run: docker compose -f compose.test.yaml down --volumes

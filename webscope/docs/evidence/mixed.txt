@@ -1,0 +1,4 @@
+{ round: 1, distinct: 1000, p95Ms: 15403, lastMs: 18372 }
+{ round: 2, distinct: 1000, p95Ms: 15364, lastMs: 18325 }
+{ round: 3, distinct: 1000, p95Ms: 15498, lastMs: 18445 }
+{"concurrency":32,"total":3000,"distinct":1000,"requests":3000,"passed":2970,"incidents":10,"elapsedMs":138483,"queueFailures":0}

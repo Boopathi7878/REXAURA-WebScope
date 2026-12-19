@@ -1,0 +1,4 @@
+PASS login, origin checks, authorization, tenant and client isolation
+PASS competing schedulers, failure threshold, deduplication and local SMTP delivery
+PASS restart with pending work, recovery, maintenance, disabled delivery, report, stale and duplicate writes, revocation
+PASS Chromium login, monitor creation, pause, mobile viewport and navigation

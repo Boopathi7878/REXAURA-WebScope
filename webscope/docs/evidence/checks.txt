@@ -1,0 +1,27 @@
+✔ native HTTP path connects to pinned IP, checks Host, enforces response size and rejects redirected private DNS (18.565645ms)
+✔ native TLS path validates server name and captures certificate expiry (80.109344ms)
+✔ one active incident, stable through repeated errors and partial recovery (1.457838ms)
+✔ maintenance suppresses changes to incidents (0.180119ms)
+✔ unknown never promotes a check to healthy (0.098156ms)
+✔ invalid interval rejected (0.801939ms)
+✔ private, metadata and non-web destinations rejected (1.742373ms)
+✔ reject mixed DNS answers (0.503733ms)
+✔ pin the validated public address (0.230925ms)
+✔ redirect back into private space never requested (0.44173ms)
+✔ public HTTPS redirect cannot downgrade (0.209263ms)
+✔ DNS and HTTP failures have separate outcomes (0.458855ms)
+✔ timeout bounds the whole exchange (21.191843ms)
+✔ assertion validation (0.266378ms)
+✔ no response content in metadata (2.667996ms)
+✔ expiry alert fires only upon entering warning window (0.099648ms)
+✔ page changes require a baseline (0.051447ms)
+✔ scope requires client id for client role (0.061592ms)
+✔ password verifiers reject wrong password (525.351952ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 692.160228
